@@ -3,7 +3,7 @@ Hi! I'm Najmudeen Sait M, a Computer Science and Engineering graduate passionate
 
 
 ## 🌐 Socials:
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-00FF9D?logo=google-chrome&logoColor=white)](https://my-portfolio-z9t5.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-00FF9D?logo=google-chrome&logoColor=white)] (https://my-portfolio-z9t5.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/najmudeen-sait-m) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:najmudeensait2004@gmail.com) 
 
 # 💻 Tech Stack:
