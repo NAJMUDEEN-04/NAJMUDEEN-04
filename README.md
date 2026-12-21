@@ -16,6 +16,6 @@ Hi! I'm Najmudeen Sait M, a Computer Science and Engineering graduate passionate
 ![](https://github-contributor-stats.vercel.app/api?username=NAJMUDEEN-04&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=NAJMUDEEN-04&icon=1&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=NAJMUDEEN-04&icon=1&color=00FF9D)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
